@@ -92,6 +92,7 @@ SWIFT_INLINE char* swift_ftsent_getname(FTSENT* entry) {
 #include <libproc.h>
 #include <removefile.h>
 #include <crt_externs.h>
+#include <xlocale.h>
 
 SWIFT_INLINE unsigned long swift_FIOSETOWN() {
   return FIOSETOWN;
