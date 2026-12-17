@@ -1,12 +1,10 @@
-// swift-tools-version: 6.2
+// swift-tools-version: 6.4
 
 import PackageDescription
 
 let package = Package(
   name: "LittleC",
-  platforms: [
-    .macOS(.v10_15), .iOS(.v13), .tvOS(.v13), .watchOS(.v6), .macCatalyst(.v13),
-  ],
+  platforms: [.macOS(.v14), .iOS(.v15), .tvOS(.v15), .watchOS(.v9), .macCatalyst(.v15)],
   products: [
     .library(name: "LittleC", targets: ["LittleC"]),
     .library(name: "PlatformC", targets: ["PlatformC"]),
