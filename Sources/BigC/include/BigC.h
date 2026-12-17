@@ -34,6 +34,7 @@
 #include <sys/file.h>
 #include <sys/ioctl.h>
 #include <sys/xattr.h>
+#include <locale.h>
 #if defined(__linux__)
 #include <sys/sendfile.h>
 #endif
